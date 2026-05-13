@@ -63,7 +63,7 @@
     "@types/uuid": "^10.0.0",
     "@vitest/browser": "^4.0.15",
     "concurrently": "^9.2.1",
-    "cypress": "^15.6.0",
+    "cypress": "^15.15.0",
     "jasmine-core": "~5.9.0",
     "jsdom": "^27.2.0",
     "karma": "^6.4.4",
